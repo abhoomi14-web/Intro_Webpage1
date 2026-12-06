@@ -1,0 +1,54 @@
+
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+.profile-card {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border: 2px solid #dddddd;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    color: purple;
+    font-size: 28px;
+}
+
+h2 {
+    color: #333333;
+}
+
+p {
+    color: #555555;
+    font-size: 16px;
+}
+
+ul {
+    text-align: left;
+    padding-left: 40px;
+}
+
+li {
+    margin: 8px;
+}
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: darkviolet;
+}
