@@ -1,0 +1,49 @@
+
+.container {
+    background-color: white;
+    width: 350px;
+    margin: 40px auto;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+.container h1 {
+    text-align: center;
+    color: purple;
+}
+
+.container label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.container input {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.container button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: darkviolet;
+}
+
+#message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
