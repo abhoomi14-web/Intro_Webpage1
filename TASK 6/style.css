@@ -1,0 +1,153 @@
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+
+
+/* Main team section */
+
+.team-section {
+    text-align: center;
+    padding: 30px;
+}
+
+.team-section h1 {
+    color: purple;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #666;
+    font-size: 16px;
+}
+
+
+/* Flexbox container */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+
+/* Profile cards */
+
+.profile-card {
+    background-color: white;
+    width: 280px;
+    padding: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+    transition: transform 0.3s ease;
+}
+
+
+/* Profile images */
+
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid purple;
+}
+
+
+/* Card headings */
+
+.profile-card h2 {
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.profile-card h3 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.profile-card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.profile-card .skills {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* Hover effect */
+
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Button styling */
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: darkviolet;
+}
+
+
+/* JavaScript message */
+
+#message {
+    color: purple;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+
+/* Responsive design for mobile */
+
+@media (max-width: 768px) {
+
+    .cards-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .team-section {
+        padding: 10px;
+    }
+
+    .team-section h1 {
+        font-size: 26px;
+    }
+
+}
