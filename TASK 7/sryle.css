@@ -1,0 +1,176 @@
+
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+}
+
+
+/* Main Container */
+
+.todo-container {
+    background-color: white;
+    max-width: 500px;
+    width: 100%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+
+/* Input Section */
+
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+
+/* Buttons */
+
+button {
+    background-color: purple;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: darkviolet;
+}
+
+
+/* Error Message */
+
+#errorMessage {
+    color: red;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+
+/* Task Header */
+
+.task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.task-header h2 {
+    color: #333;
+    font-size: 20px;
+}
+
+#taskCount {
+    color: purple;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* Task List */
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+
+/* Individual Task */
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #f4f4f9;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 7px;
+    border: 1px solid #ddd;
+}
+
+
+/* Completed Task */
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: gray;
+}
+
+
+/* Task Text */
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+
+/* Delete Button */
+
+.delete-button {
+    background-color: #e53935;
+    padding: 8px 12px;
+}
+
+.delete-button:hover {
+    background-color: #b71c1c;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+    .todo-container {
+        padding: 20px;
+        margin: 15px auto;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .input-section button {
+        width: 100%;
+    }
+
+}
