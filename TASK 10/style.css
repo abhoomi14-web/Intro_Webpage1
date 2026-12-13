@@ -1,0 +1,394 @@
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at top left, #27346b, transparent 40%),
+        radial-gradient(circle at bottom right, #44235e, transparent 40%),
+        #101426;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.main-container {
+    width: 100%;
+    max-width: 520px;
+}
+
+.counter-card {
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border-radius: 25px;
+
+    padding: 35px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #A5B4FC;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 27px;
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #9CA3B8;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.icon-box {
+    width: 48px;
+    height: 48px;
+
+    border-radius: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #6655E8,
+        #A855F7
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   COUNTER DISPLAY
+========================= */
+
+.counter-display {
+    background: linear-gradient(
+        145deg,
+        #202B4A,
+        #19213B
+    );
+
+    border: 1px solid rgba(165, 180, 252, 0.15);
+
+    border-radius: 20px;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.display-label {
+    color: #9CA3B8;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+.counter-value {
+    font-size: 76px;
+    font-weight: 800;
+
+    margin: 15px 0;
+
+    transition: color 0.3s ease,
+                transform 0.2s ease;
+
+    overflow-wrap: anywhere;
+}
+
+.counter-value.positive {
+    color: #34D399;
+}
+
+.counter-value.negative {
+    color: #FB7185;
+}
+
+.counter-value.zero {
+    color: #A5B4FC;
+}
+
+.counter-value.pop {
+    transform: scale(1.12);
+}
+
+
+/* =========================
+   STATUS
+========================= */
+
+.status {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    padding: 8px 14px;
+
+    border-radius: 30px;
+
+    color: #C4C9DB;
+
+    font-size: 11px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    background: #34D399;
+
+    border-radius: 50%;
+}
+
+
+/* =========================
+   ACTION SECTION
+========================= */
+
+.actions h3 {
+    color: #D1D5E5;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 15px;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 14px;
+}
+
+
+/* =========================
+   MAIN BUTTONS
+========================= */
+
+.action-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 110px;
+
+    border: none;
+    border-radius: 16px;
+
+    color: white;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.increase {
+    background: linear-gradient(
+        135deg,
+        #6655E8,
+        #8B5CF6
+    );
+
+    box-shadow: 0 8px 20px rgba(102, 85, 232, 0.2);
+}
+
+.decrease {
+    background: linear-gradient(
+        135deg,
+        #D94670,
+        #F472B6
+    );
+
+    box-shadow: 0 8px 20px rgba(217, 70, 112, 0.2);
+}
+
+.button-icon {
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.action-button:hover {
+    transform: translateY(-4px);
+    filter: brightness(1.12);
+}
+
+.action-button:active {
+    transform: scale(0.96);
+}
+
+
+/* =========================
+   SECONDARY BUTTONS
+========================= */
+
+.extra-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+    margin-top: 15px;
+}
+
+.secondary-button {
+    min-height: 48px;
+
+    background: #252E49;
+
+    border: 1px solid #374263;
+    border-radius: 12px;
+
+    color: #D1D5E5;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.secondary-button span {
+    color: #A5B4FC;
+
+    font-weight: 800;
+    font-size: 15px;
+
+    margin-right: 5px;
+}
+
+.secondary-button:hover {
+    background: #303B5C;
+    border-color: #8B5CF6;
+    transform: translateY(-2px);
+}
+
+.secondary-button:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    margin-top: 30px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer p {
+    color: #69738F;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .counter-card {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .counter-value {
+        font-size: 62px;
+    }
+
+    .action-button {
+        min-height: 95px;
+    }
+
+    .extra-actions {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Counter App</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="main-container">
+
+        <div class="counter-card">
+
+            <!-- Header -->
+            <header class="header">
+                <div>
+                    <p class="eyebrow">PERSONAL DASHBOARD</p>
+                    <h1>My Counter App</h1>
+                    <p class="subtitle">
+                        A little progress every single day.
+                    </p>
+                </div>
+
+                <div class="icon-box">
+                    <span>↗</span>
+                </div>
+            </header>
+
+
+            <!-- Counter Display -->
+            <section class="counter-display">
+
+                <p class="display-label">CURRENT COUNT</p>
+
+                <h2 id="counterValue" class="counter-value zero">
+                    0
+                </h2>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Ready to start</span>
+                </div>
+
+            </section>
+
+
+            <!-- Main Actions -->
+            <section class="actions">
+
+                <h3>Control Counter</h3>
+
+                <div class="button-grid">
+
+                    <button id="increaseButton" class="action-button increase">
+                        <span class="button-icon">+</span>
+                        <span>Increase</span>
+                    </button>
+
+                    <button id="decreaseButton" class="action-button decrease">
+                        <span class="button-icon">−</span>
+                        <span>Decrease</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- Extra Actions -->
+            <section class="extra-actions">
+
+                <button id="increaseFiveButton" class="secondary-button">
+                    <span>＋5</span>
+                    Increase by 5
+                </button>
+
+                <button id="resetButton" class="secondary-button reset">
+                    <span>↻</span>
+                    Reset Counter
+                </button>
+
+            </section>
+
+
+            <!-- Footer -->
+            <footer>
+                <p>BUILT WITH HTML • CSS • JAVASCRIPT</p>
+            </footer>
+
+        </div>
+
+    </main>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
