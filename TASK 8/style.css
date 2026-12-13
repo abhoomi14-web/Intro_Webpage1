@@ -1,0 +1,255 @@
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2,
+        #f093fb
+    );
+
+    min-height: 100vh;
+}
+
+
+/* =========================
+   QUIZ CONTAINER
+========================= */
+
+.quiz-container {
+    background: rgba(255, 255, 255, 0.97);
+
+    max-width: 650px;
+    width: 100%;
+
+    margin: 30px auto;
+    padding: 35px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 15px 45px rgba(35, 20, 80, 0.25);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+h1 {
+    text-align: center;
+    font-size: 34px;
+
+    background: linear-gradient(
+        90deg,
+        #7c3aed,
+        #ec4899
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   QUESTIONS
+========================= */
+
+.question {
+    background: linear-gradient(
+        120deg,
+        #f5f3ff,
+        #fdf2f8
+    );
+
+    padding: 18px;
+    margin-bottom: 18px;
+
+    border-radius: 14px;
+    border-left: 5px solid #a78bfa;
+
+    transition: 0.3s ease;
+}
+
+.question:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 5px 15px
+        rgba(124, 58, 237, 0.12);
+}
+
+.question h3 {
+    color: #312e81;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   ANSWER OPTIONS
+========================= */
+
+.question label {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 10px;
+    margin-top: 8px;
+
+    background: white;
+
+    border: 1px solid #e5d9ff;
+    border-radius: 9px;
+
+    color: #37304d;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.question label:hover {
+    background: #ede9fe;
+    border-color: #9333ea;
+}
+
+.question input[type="radio"] {
+    accent-color: #8b5cf6;
+    cursor: pointer;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    display: block;
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #ec4899
+    );
+
+    color: white;
+
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 15px
+        rgba(139, 92, 246, 0.3);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+#errorMessage {
+    color: #e11d48;
+    font-size: 14px;
+    text-align: center;
+    min-height: 18px;
+}
+
+
+/* =========================
+   RESULT SECTION
+========================= */
+
+#result {
+    margin-top: 20px;
+    padding: 15px;
+
+    text-align: center;
+
+    color: #312e81;
+    font-size: 18px;
+    font-weight: bold;
+
+    border-radius: 12px;
+}
+
+
+/* =========================
+   RESTART BUTTON
+========================= */
+
+#restartButton {
+    margin-top: 12px;
+    background: linear-gradient(
+        135deg,
+        #10b981,
+        #059669
+    );
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .quiz-container {
+        padding: 22px;
+        margin: 15px auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .question {
+        padding: 14px;
+    }
+
+    .question h3 {
+        font-size: 15px;
+    }
+}
