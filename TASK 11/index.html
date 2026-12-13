@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Image Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="gallery-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <p class="eyebrow">VISUAL COLLECTION</p>
+                <h1>My Image Gallery<span>.</span></h1>
+                <p class="subtitle">
+                    Explore beautiful moments captured around the world.
+                </p>
+            </div>
+
+            <div class="gallery-icon">✦</div>
+        </header>
+
+
+        <!-- Main Gallery -->
+        <section class="gallery-card">
+
+            <div class="image-wrapper">
+
+                <img
+                    id="galleryImage"
+                    src=""
+                    alt="Gallery photograph"
+                >
+
+                <div class="image-counter" id="imageCounter">
+                    IMAGE 1 OF 6
+                </div>
+
+            </div>
+
+
+            <!-- Caption -->
+            <div class="image-info">
+
+                <div>
+                    <p class="image-category" id="imageCategory">
+                        NATURE
+                    </p>
+
+                    <h2 id="imageTitle">
+                        Mountain Escape
+                    </h2>
+
+                    <p id="imageCaption">
+                        Discover the beauty of nature.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- Navigation Dots -->
+            <div class="dots-container" id="dotsContainer">
+            </div>
+
+
+            <!-- Navigation Buttons -->
+            <div class="controls">
+
+                <button id="previousButton" class="nav-button">
+                    <span>←</span>
+                    Previous
+                </button>
+
+                <button id="playButton" class="play-button">
+                    <span id="playIcon">▶</span>
+                    <span id="playText">Play Slideshow</span>
+                </button>
+
+                <button id="nextButton" class="nav-button next-button">
+                    Next
+                    <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>DESIGNED WITH HTML • CSS • JAVASCRIPT</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
