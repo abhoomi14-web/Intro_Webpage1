@@ -1,0 +1,239 @@
+
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2,
+        #f093fb
+    );
+
+    transition: background 0.5s ease;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    background: rgba(255, 255, 255, 0.96);
+
+    width: 100%;
+    max-width: 550px;
+
+    padding: 40px 30px;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 45px
+        rgba(35, 20, 80, 0.25);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+h1 {
+    font-size: 30px;
+
+    background: linear-gradient(
+        90deg,
+        #7c3aed,
+        #ec4899
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   COLOR DISPLAY
+========================= */
+
+.color-display {
+    background: #f5f3ff;
+
+    padding: 18px;
+
+    border-radius: 14px;
+
+    margin-bottom: 30px;
+
+    border: 1px solid #e5d9ff;
+}
+
+.color-display p {
+    color: #777;
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.color-display h2 {
+    color: #7c3aed;
+    font-size: 23px;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   BUTTON CONTAINER
+========================= */
+
+.button-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+}
+
+
+/* =========================
+   COMMON BUTTON STYLING
+========================= */
+
+button {
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 7px 15px
+        rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+
+/* =========================
+   COLOR BUTTONS
+========================= */
+
+.red {
+    background: #ef4444;
+}
+
+.green {
+    background: #16a34a;
+}
+
+.blue {
+    background: #2563eb;
+}
+
+.yellow {
+    background: #eab308;
+    color: #222;
+}
+
+
+/* =========================
+   EXTRA BUTTONS
+========================= */
+
+.extra-buttons {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin-top: 22px;
+}
+
+.random-button {
+    background: linear-gradient(
+        135deg,
+        #8b5cf6,
+        #ec4899
+    );
+}
+
+.reset-button {
+    background: #334155;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-text {
+    color: #999;
+    font-size: 12px;
+    margin-top: 28px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 28px 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .button-container {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        width: 100%;
+    }
+}
