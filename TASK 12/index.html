@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Guess the Number</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <div class="game-card">
+
+            <!-- Header -->
+            <header class="header">
+
+                <div>
+                    <p class="eyebrow">NUMBER CHALLENGE</p>
+
+                    <h1>Guess the Number<span>.</span></h1>
+
+                    <p class="subtitle">
+                        Can you find the secret number?
+                    </p>
+                </div>
+
+                <div class="game-icon">
+                    🎯
+                </div>
+
+            </header>
+
+            <!-- Game Instructions -->
+            <section class="instructions">
+
+                <p>I'm thinking of a number between</p>
+
+                <h2>1 - 20</h2>
+
+                <p>Can you guess it in 5 attempts?</p>
+
+            </section>
+
+            <!-- Score Section -->
+            <section class="stats">
+
+                <div class="stat-box">
+
+                    <p>ATTEMPTS LEFT</p>
+
+                    <h2 id="attemptsLeft">5</h2>
+
+                </div>
+
+                <div class="stat-box">
+
+                    <p>YOUR SCORE</p>
+
+                    <h2 id="score">0</h2>
+
+                </div>
+
+            </section>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+
+                <div id="progressBar" class="progress-bar"></div>
+
+            </div>
+
+            <!-- Input Section -->
+            <section class="input-section">
+
+                <label for="userGuess">
+                    Enter your guess
+                </label>
+
+                <input
+                    type="number"
+                    id="userGuess"
+                    placeholder="Enter a number..."
+                    min="1"
+                    max="20"
+                >
+
+                <button id="checkButton">
+                    Check Guess →
+                </button>
+
+            </section>
+
+            <!-- Message Section -->
+            <div id="message" class="message" role="status" aria-live="polite">
+                Good luck! Make your first guess.
+            </div>
+
+            <!-- Play Again Button -->
+            <button id="restartButton" class="restart-button" hidden>
+                ↻ Play Again
+            </button>
+
+            <!-- Footer -->
+            <footer>
+
+                <p>THINK SMART • GUESS RIGHT • WIN BIG</p>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

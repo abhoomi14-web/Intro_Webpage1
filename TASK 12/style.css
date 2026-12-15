@@ -1,0 +1,464 @@
+/* =========================
+   GLOBAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: 'Inter', sans-serif;
+
+    background:
+        radial-gradient(circle at top left, #373078, transparent 40%),
+        radial-gradient(circle at bottom right, #52275f, transparent 40%),
+        #111426;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    color: white;
+}
+
+
+/* =========================
+   GAME CONTAINER
+========================= */
+
+.game-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.07);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    backdrop-filter: blur(20px);
+
+    padding: 35px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #A5B4FC;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 25px;
+    font-weight: 800;
+
+    margin-bottom: 8px;
+}
+
+h1 span {
+    color: #A78BFA;
+}
+
+.subtitle {
+    color: #9CA3B8;
+    font-size: 12px;
+}
+
+.game-icon {
+    width: 48px;
+    height: 48px;
+
+    background: linear-gradient(
+        135deg,
+        #6655E8,
+        #A855F7
+    );
+
+    border-radius: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+}
+
+
+/* =========================
+   INSTRUCTIONS
+========================= */
+
+.instructions {
+    background: linear-gradient(
+        135deg,
+        #292D55,
+        #30244F
+    );
+
+    padding: 22px;
+
+    text-align: center;
+
+    border-radius: 16px;
+
+    margin-bottom: 20px;
+}
+
+.instructions p {
+    color: #B7BBD1;
+    font-size: 12px;
+}
+
+.instructions h2 {
+    color: #C4B5FD;
+
+    font-size: 32px;
+
+    margin: 10px 0;
+}
+
+
+/* =========================
+   STATISTICS
+========================= */
+
+.stats {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 12px;
+
+    margin-bottom: 15px;
+}
+
+.stat-box {
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 13px;
+
+    padding: 17px;
+
+    text-align: center;
+}
+
+.stat-box p {
+    color: #929BB9;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.stat-box h2 {
+    color: #A78BFA;
+
+    font-size: 28px;
+
+    margin-top: 8px;
+}
+
+
+/* =========================
+   PROGRESS BAR
+========================= */
+
+.progress-container {
+    width: 100%;
+    height: 7px;
+
+    background: #303650;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #8B5CF6,
+        #EC4899
+    );
+
+    border-radius: 10px;
+
+    transition: width 0.4s ease;
+}
+
+
+/* =========================
+   INPUT SECTION
+========================= */
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.input-section label {
+    color: #D1D5E5;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+
+    padding: 15px;
+
+    background: #202641;
+
+    border: 1px solid #424B70;
+
+    border-radius: 11px;
+
+    outline: none;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-family: inherit;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #A78BFA;
+
+    box-shadow: 0 0 0 3px
+        rgba(167, 139, 250, 0.15);
+}
+
+input::placeholder {
+    color: #777F9C;
+}
+
+
+/* =========================
+   CHECK BUTTON
+========================= */
+
+#checkButton {
+    width: 100%;
+
+    padding: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #6655E8,
+        #A855F7
+    );
+
+    border: none;
+
+    border-radius: 11px;
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+#checkButton:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 20px
+        rgba(139, 92, 246, 0.3);
+}
+
+#checkButton:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.message {
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border-radius: 11px;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    color: #C4B5FD;
+
+    line-height: 1.5;
+
+    min-height: 48px;
+}
+
+.message.success {
+    background: rgba(16, 185, 129, 0.12);
+    color: #34D399;
+}
+
+.message.error {
+    background: rgba(244, 63, 94, 0.12);
+    color: #FB7185;
+}
+
+.message.warning {
+    background: rgba(234, 179, 8, 0.12);
+    color: #FACC15;
+}
+
+
+/* =========================
+   RESTART BUTTON
+========================= */
+
+.restart-button {
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 14px;
+
+    background: #202641;
+
+    border: 1px solid #A78BFA;
+
+    border-radius: 11px;
+
+    color: #C4B5FD;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.restart-button:hover {
+    background: #34305D;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+
+    margin-top: 28px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+footer p {
+    color: #69738F;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   WINNING CELEBRATION
+========================= */
+
+.game-card.win {
+    animation: celebrate 0.6s ease;
+}
+
+@keyframes celebrate {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 480px) {
+
+    .game-card {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .game-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .instructions h2 {
+        font-size: 27px;
+    }
+
+}
