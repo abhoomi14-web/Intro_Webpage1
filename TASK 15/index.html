@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopSphere | Online Shopping</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION BAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </span>
+                ShopSphere<span class="logo-dot">.</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#products">Products</a>
+                <a href="#about">About</a>
+            </div>
+
+            <button id="cartButton" class="cart-button">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                <span>Cart</span>
+
+                <span id="cartCount" class="cart-count">0</span>
+
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =========================
+         HERO SECTION
+    ========================== -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                YOUR EVERYDAY SHOPPING DESTINATION
+            </span>
+
+            <h1>
+                Discover Products.<br>
+                <span>Love Every Purchase.</span>
+            </h1>
+
+            <p>
+                Explore quality products, amazing collections
+                and everything you need in one place.
+            </p>
+
+            <a href="#products" class="hero-button">
+                Explore Products
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+        <div class="hero-decoration">
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         PRODUCT SECTION
+    ========================== -->
+
+    <main id="products" class="products-section">
+
+        <div class="section-header">
+
+            <div>
+                <span class="section-tag">OUR COLLECTION</span>
+                <h2>Explore Products</h2>
+                <p>Find something you'll love.</p>
+            </div>
+
+            <div class="product-search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search products..."
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- CATEGORY FILTERS -->
+
+        <div class="category-filters">
+
+            <button class="category-button active" data-category="All">
+                All Products
+            </button>
+
+            <button class="category-button" data-category="Electronics">
+                Electronics
+            </button>
+
+            <button class="category-button" data-category="Fashion">
+                Fashion
+            </button>
+
+            <button class="category-button" data-category="Accessories">
+                Accessories
+            </button>
+
+        </div>
+
+
+        <!-- PRODUCT GRID -->
+
+        <div id="productGrid" class="product-grid">
+
+            <!-- Products will be generated using JavaScript -->
+
+        </div>
+
+        <div id="noProducts" class="no-products" hidden>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <h3>No products found</h3>
+
+            <p>Try searching for something else.</p>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================
+         ABOUT SECTION
+    ========================== -->
+
+    <section id="about" class="about-section">
+
+        <div>
+            <h2>Shopping made simple.</h2>
+
+            <p>
+                ShopSphere brings your favourite products together
+                with a simple and convenient shopping experience.
+            </p>
+        </div>
+
+        <div class="about-features">
+
+            <div>
+                <i class="fa-solid fa-truck-fast"></i>
+                <span>Easy Shopping</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Quality Products</span>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-heart"></i>
+                <span>Made for You</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         CART OVERLAY
+    ========================== -->
+
+    <div id="cartOverlay" class="cart-overlay"></div>
+
+
+    <!-- =========================
+         SHOPPING CART DRAWER
+    ========================== -->
+
+    <aside id="cartDrawer" class="cart-drawer">
+
+        <div class="cart-header">
+
+            <div>
+                <h2>Your Cart</h2>
+                <p id="cartSubtitle">0 items in your cart</p>
+            </div>
+
+            <button id="closeCartButton" class="close-cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+
+        <!-- CART ITEMS -->
+
+        <div id="cartItems" class="cart-items">
+
+            <!-- Cart items generated using JavaScript -->
+
+        </div>
+
+
+        <!-- EMPTY CART -->
+
+        <div id="emptyCart" class="empty-cart">
+
+            <i class="fa-solid fa-bag-shopping"></i>
+
+            <h3>Your cart is empty</h3>
+
+            <p>Add some products to get started!</p>
+
+        </div>
+
+
+        <!-- CART FOOTER -->
+
+        <div class="cart-footer">
+
+            <div class="total-row">
+
+                <span>Total Amount</span>
+
+                <strong id="cartTotal">₹0</strong>
+
+            </div>
+
+            <button id="checkoutButton" class="checkout-button">
+                Proceed to Checkout
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <p class="checkout-note">
+                Demo shopping website – no real payment.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         TOAST NOTIFICATION
+    ========================== -->
+
+    <div id="toast" class="toast">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="toastMessage">Product added to cart!</span>
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#" class="logo">
+            ShopSphere<span class="logo-dot">.</span>
+        </a>
+
+        <p>© 2026 ShopSphere. Built with HTML, CSS & JavaScript.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
