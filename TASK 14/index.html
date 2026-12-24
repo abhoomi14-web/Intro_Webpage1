@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors | Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <header class="header">
+            <p class="tagline">THE ULTIMATE BATTLE</p>
+            <h1>Rock <span>Paper</span> Scissors</h1>
+            <p class="subtitle">Choose your move and challenge the computer!</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="score-card">
+                <span class="score-label">YOU</span>
+                <h2 id="userScore">0</h2>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="score-card">
+                <span class="score-label">COMPUTER</span>
+                <h2 id="computerScore">0</h2>
+            </div>
+        </section>
+
+        <section class="battle-section">
+            <h2>Make Your Move</h2>
+            <p class="instruction">Select one of the three options below</p>
+
+            <div class="choices">
+                <button class="choice-btn" data-choice="rock">
+                    <span class="emoji">🪨</span>
+                    <span>Rock</span>
+                </button>
+
+                <button class="choice-btn" data-choice="paper">
+                    <span class="emoji">📄</span>
+                    <span>Paper</span>
+                </button>
+
+                <button class="choice-btn" data-choice="scissors">
+                    <span class="emoji">✂️</span>
+                    <span>Scissors</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="result-section">
+            <h2>Round Result</h2>
+
+            <div class="battle-result">
+                <div class="player-choice">
+                    <span class="choice-title">YOUR CHOICE</span>
+                    <span class="result-emoji" id="userChoice">❔</span>
+                    <p id="userChoiceText">Waiting...</p>
+                </div>
+
+                <div class="result-divider">VS</div>
+
+                <div class="computer-choice">
+                    <span class="choice-title">COMPUTER'S CHOICE</span>
+                    <span class="result-emoji" id="computerChoice">❔</span>
+                    <p id="computerChoiceText">Waiting...</p>
+                </div>
+            </div>
+
+            <div class="result-message" id="resultMessage">
+                Choose your move to start!
+            </div>
+
+            <p class="round-counter">
+                ROUND <span id="roundCount">0</span>
+            </p>
+        </section>
+
+        <button id="restartButton" class="restart-btn">
+            ↻ Restart Game
+        </button>
+
+        <footer>
+            <p>Built with HTML • CSS • JavaScript</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

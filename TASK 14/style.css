@@ -1,0 +1,278 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    background: linear-gradient(135deg, #0b1020, #17102d, #251044);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 750px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(15px);
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.tagline {
+    color: #c084fc;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-size: clamp(28px, 6vw, 43px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.header h1 span {
+    color: #b76cff;
+}
+
+.subtitle {
+    color: #aaa6bd;
+    font-size: 14px;
+}
+
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.score-card {
+    width: 150px;
+    padding: 20px;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.score-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa6bd;
+}
+
+.score-card h2 {
+    font-size: 42px;
+    color: #c084fc;
+    margin-top: 5px;
+}
+
+.vs {
+    font-weight: 800;
+    color: #77718b;
+}
+
+.battle-section {
+    margin: 35px 0;
+}
+
+.battle-section h2,
+.result-section h2 {
+    font-size: 22px;
+}
+
+.instruction {
+    color: #aaa6bd;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.choice-btn {
+    width: 125px;
+    height: 125px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.07);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.choice-btn:hover {
+    transform: translateY(-7px);
+    background: rgba(157, 78, 221, 0.25);
+    border-color: #b76cff;
+    box-shadow: 0 10px 25px rgba(157, 78, 221, 0.2);
+}
+
+.emoji {
+    font-size: 38px;
+}
+
+.result-section {
+    margin-top: 35px;
+}
+
+.battle-result {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 25px 0;
+}
+
+.player-choice,
+.computer-choice {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.choice-title {
+    font-size: 10px;
+    color: #aaa6bd;
+    letter-spacing: 1px;
+}
+
+.result-emoji {
+    font-size: 42px;
+}
+
+.player-choice p,
+.computer-choice p {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.result-divider {
+    color: #8d849f;
+    font-weight: 800;
+}
+
+.result-message {
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(157, 78, 221, 0.12);
+    border: 1px solid rgba(183, 108, 255, 0.2);
+    color: #d8b4fe;
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.result-message.win {
+    color: #86efac;
+    background: rgba(34, 197, 94, 0.12);
+}
+
+.result-message.lose {
+    color: #fca5a5;
+    background: rgba(239, 68, 68, 0.12);
+}
+
+.result-message.draw {
+    color: #fde68a;
+    background: rgba(234, 179, 8, 0.12);
+}
+
+.round-counter {
+    color: #aaa6bd;
+    font-size: 12px;
+    margin-top: 18px;
+    letter-spacing: 2px;
+}
+
+.round-counter span {
+    color: white;
+    font-weight: 700;
+}
+
+.restart-btn {
+    margin-top: 25px;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #9333ea, #6d28d9);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.restart-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(147, 51, 234, 0.3);
+}
+
+footer {
+    margin-top: 30px;
+    color: #77718b;
+    font-size: 12px;
+}
+
+@media (max-width: 550px) {
+    .game-container {
+        padding: 25px 15px;
+    }
+
+    .choices {
+        gap: 10px;
+    }
+
+    .choice-btn {
+        width: 95px;
+        height: 105px;
+        font-size: 13px;
+    }
+
+    .emoji {
+        font-size: 30px;
+    }
+
+    .battle-result {
+        gap: 15px;
+    }
+
+    .scoreboard {
+        gap: 12px;
+    }
+
+    .score-card {
+        width: 120px;
+    }
+}
