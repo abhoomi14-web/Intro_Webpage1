@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="dashboard">
+
+        <header class="header">
+            <div class="logo">☀️ Weatherly</div>
+            <p>Your personal weather companion</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                >
+
+                <button id="searchButton">Search</button>
+            </div>
+
+            <button id="locationButton" class="location-btn">
+                📍 Use My Location
+            </button>
+
+            <p id="errorMessage" class="error-message"></p>
+            <p id="loadingMessage" class="loading-message"></p>
+
+        </section>
+
+        <!-- Current Weather -->
+        <section id="weatherSection" class="weather-section">
+
+            <div class="weather-main">
+
+                <div>
+                    <p class="label">CURRENT WEATHER</p>
+                    <h1 id="cityName">Search for a city</h1>
+                    <p id="weatherDescription">Weather information will appear here</p>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">
+                    🌤️
+                </div>
+
+            </div>
+
+            <div class="temperature">
+                <span id="temperature">--</span>
+                <span class="degree">°C</span>
+            </div>
+
+            <p class="feels-like">
+                Feels like <span id="feelsLike">--</span>°C
+            </p>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <span class="detail-icon">💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="windSpeed">-- km/h</h3>
+                </div>
+
+                <div class="detail-card">
+                    <span class="detail-icon">🌧️</span>
+                    <p>Precipitation</p>
+                    <h3 id="precipitation">-- mm</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Three Day Forecast -->
+        <section class="forecast-section">
+
+            <h2>3-Day Forecast</h2>
+
+            <div class="forecast-container" id="forecastContainer">
+
+                <div class="forecast-card">
+                    <p>Day 1</p>
+                    <span>🌤️</span>
+                    <h3>--°</h3>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Day 2</p>
+                    <span>☀️</span>
+                    <h3>--°</h3>
+                </div>
+
+                <div class="forecast-card">
+                    <p>Day 3</p>
+                    <span>🌧️</span>
+                    <h3>--°</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Weatherly | Built with HTML, CSS & JavaScript</p>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
