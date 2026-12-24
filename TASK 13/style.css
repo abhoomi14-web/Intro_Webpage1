@@ -1,0 +1,309 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+
+    background: linear-gradient(135deg, #0b1020, #17102d, #281044);
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.tagline {
+    color: #c084fc;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.header h1 span {
+    color: #b76cff;
+}
+
+.subtitle {
+    color: #aaa6bd;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Main Card */
+
+.password-card {
+    padding: 30px;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 24px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Input Fields */
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    transition: 0.3s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #b76cff;
+    box-shadow: 0 0 15px rgba(183, 108, 255, 0.15);
+}
+
+.input-wrapper input {
+    width: 100%;
+    min-width: 0;
+
+    padding: 15px;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+    color: #77718b;
+}
+
+.input-wrapper button {
+    padding: 10px 15px;
+
+    background: transparent;
+    border: none;
+
+    color: #c084fc;
+    font-family: inherit;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+/* Strength Indicator */
+
+.strength-section {
+    margin-bottom: 28px;
+}
+
+.strength-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+#strengthText {
+    font-weight: 700;
+    color: #aaa6bd;
+}
+
+.strength-bar {
+    height: 9px;
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#strengthFill {
+    width: 0%;
+    height: 100%;
+
+    border-radius: 20px;
+
+    background: #77718b;
+
+    transition: width 0.4s ease, background 0.4s ease;
+}
+
+#strengthMessage {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #aaa6bd;
+}
+
+/* Requirements */
+
+.requirements {
+    padding: 20px;
+
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.requirements h3 {
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.requirements ul {
+    list-style: none;
+}
+
+.requirements li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #aaa6bd;
+    font-size: 13px;
+
+    margin-bottom: 13px;
+
+    transition: 0.3s;
+}
+
+.requirements li:last-child {
+    margin-bottom: 0;
+}
+
+.requirements li.valid {
+    color: #86efac;
+}
+
+.check {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Confirm Password */
+
+.confirm-group {
+    margin-bottom: 15px;
+}
+
+#matchMessage {
+    font-size: 12px;
+    margin-top: 10px;
+    min-height: 16px;
+}
+
+.match-success {
+    color: #86efac;
+}
+
+.match-error {
+    color: #fca5a5;
+}
+
+/* Reset Button */
+
+.reset-btn {
+    width: 100%;
+    padding: 14px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #9333ea, #6d28d9);
+
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(147, 51, 234, 0.3);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #77718b;
+    font-size: 11px;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+
+    .password-card {
+        padding: 22px 17px;
+    }
+
+    .requirements {
+        padding: 16px;
+    }
+
+    .requirements li {
+        font-size: 12px;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+}
