@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Character Counter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="icon">✍️</div>
+            <p class="tagline">SMART TEXT ANALYZER</p>
+            <h1>Live Character <span>Counter</span></h1>
+            <p class="subtitle">
+                Write something and watch your text statistics update instantly.
+            </p>
+        </header>
+
+        <section class="editor-card">
+
+            <div class="editor-heading">
+                <label for="textInput">Your Text</label>
+                <span class="limit-label">MAX 100 CHARACTERS</span>
+            </div>
+
+            <textarea
+                id="textInput"
+                maxlength="100"
+                placeholder="Start typing something here..."
+            ></textarea>
+
+            <div class="warning" id="warningMessage">
+                ⚠️ You are approaching the character limit!
+            </div>
+
+            <div class="statistics">
+
+                <div class="stat-card">
+                    <span class="stat-icon">🔤</span>
+                    <p>Characters</p>
+                    <h2 id="characterCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">📝</span>
+                    <p>Words</p>
+                    <h2 id="wordCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-icon">📊</span>
+                    <p>Remaining</p>
+                    <h2 id="remainingCount">100</h2>
+                </div>
+
+            </div>
+
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span>Character Usage</span>
+                    <span id="percentage">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <button id="clearButton" class="clear-btn">
+                ↻ Clear Text
+            </button>
+
+        </section>
+
+        <footer>
+            <p>Built with HTML • CSS • JavaScript</p>
+            <p>Keep writing. Keep creating.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+    background: linear-gradient(135deg, #0b1020, #17102d, #281044);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 700px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.tagline {
+    color: #c084fc;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.header h1 span {
+    color: #b76cff;
+}
+
+.subtitle {
+    color: #aaa6bd;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.editor-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 30px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.editor-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    gap: 10px;
+}
+
+.editor-heading label {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.limit-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #c084fc;
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    padding: 18px;
+
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+
+    resize: vertical;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea::placeholder {
+    color: #77718b;
+}
+
+textarea:focus {
+    border-color: #b76cff;
+    box-shadow: 0 0 15px rgba(183, 108, 255, 0.12);
+}
+
+.warning {
+    display: none;
+    color: #fbbf24;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.stat-card {
+    padding: 20px 10px;
+    border-radius: 15px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    background: rgba(157, 78, 221, 0.15);
+}
+
+.stat-icon {
+    font-size: 23px;
+}
+
+.stat-card p {
+    color: #aaa6bd;
+    font-size: 12px;
+    margin: 10px 0 5px;
+}
+
+.stat-card h2 {
+    color: #c084fc;
+    font-size: 30px;
+}
+
+.progress-section {
+    margin-top: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #aaa6bd;
+    margin-bottom: 10px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 9px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #9333ea, #d946ef);
+    border-radius: 20px;
+    transition: width 0.2s ease;
+}
+
+#progressFill.warning-progress {
+    background: #f59e0b;
+}
+
+#progressFill.danger-progress {
+    background: #ef4444;
+}
+
+.clear-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #9333ea, #6d28d9);
+    color: white;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clear-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(147, 51, 234, 0.3);
+}
+
+footer {
+    text-align: center;
+    color: #77718b;
+    font-size: 12px;
+    margin-top: 25px;
+    line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+    .editor-card {
+        padding: 20px 15px;
+    }
+
+    .statistics {
+        gap: 8px;
+    }
+
+    .stat-card {
+        padding: 15px 5px;
+    }
+
+    .stat-card h2 {
+        font-size: 24px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+
+    textarea {
+        height: 150px;
+    }
+}
